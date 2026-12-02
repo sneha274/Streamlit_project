@@ -87,7 +87,7 @@ dependencies = [
   # compression, which our gzip wrapper relies on.
   "starlette>=0.46.0,<2",
   # ASGI server:
-  "uvicorn>=0.30.0,<1",
+  "uvicorn>=0.54.0,<1",
   # Faster http parsing for Starlette server:
   "httptools>=0.6.3,<1",
   # Required by starlette:
